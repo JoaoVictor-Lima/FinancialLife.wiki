@@ -1,1 +1,1 @@
-Welcome to the FinancialLife wiki!
+Bem vindos ao FinancialLife, o app das suas finanças.
